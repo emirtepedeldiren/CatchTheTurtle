@@ -1,6 +1,7 @@
 import turtle
 import time
 import random
+import winsound
 
 #Screen_ayarları
 back_ground = turtle.Screen()
@@ -31,6 +32,9 @@ game_over = False
 sayac = 0
 start_time = time.time()
 
+def click_sound():
+
+    winsound.Beep(600,40)
 
 def turtle_movement():
     if game_over:
@@ -58,8 +62,8 @@ def click(x,y):
     global sayac
     if not game_over:
         sayac += 1
+        click_sound()
         score_board()
-
 
 def countdown():
     global game_over
