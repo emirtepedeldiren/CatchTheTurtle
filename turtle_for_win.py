@@ -32,7 +32,7 @@ game_over = False
 sayac = 0
 start_time = time.time()
 
-def click_sound():
+def beep_sound():
 
     winsound.Beep(600,40)
 
@@ -61,8 +61,9 @@ def click(x,y):
 
     global sayac
     if not game_over:
+        
         sayac += 1
-        click_sound()
+        beep_sound()
         score_board()
 
 def countdown():
